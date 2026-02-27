@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist } from "next/font/google";
+import Link from "next/link";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -26,13 +27,13 @@ export default function RootLayout({
             <nav>
               <ul className="flex gap-6 text-sm font-medium">
                 <li>
-                  <a href="/" className="hover:text-amber-300 transition-colors">トップ</a>
+                  <Link href="/" className="hover:text-amber-300 transition-colors">トップ</Link>
                 </li>
                 <li>
-                  <a href="/menu" className="hover:text-amber-300 transition-colors">メニュー</a>
+                  <Link href="/menu" className="hover:text-amber-300 transition-colors">メニュー</Link>
                 </li>
                 <li>
-                  <a href="/kodawari" className="hover:text-amber-300 transition-colors">こだわり</a>
+                  <Link href="/kodawari" className="hover:text-amber-300 transition-colors">こだわり</Link>
                 </li>
               </ul>
             </nav>
